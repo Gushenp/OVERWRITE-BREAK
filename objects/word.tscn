@@ -1,0 +1,43 @@
+[gd_scene format=3 uid="uid://dbxejm5mmwa32"]
+
+[ext_resource type="Script" uid="uid://cfd5jivyownc5" path="res://scprits/word.gd" id="1_uetww"]
+[ext_resource type="FontFile" uid="uid://bb7hyjuxcvo0w" path="res://fonts/Charybdis.ttf" id="2_mb16t"]
+[ext_resource type="Texture2D" uid="uid://dtqjikt1vysii" path="res://sprites/particles/pixil-frame-0 (9).png" id="3_2vg0a"]
+
+[node name="Word" type="Node2D" unique_id=1386261989]
+script = ExtResource("1_uetww")
+speed = 50.0
+
+[node name="Label" type="RichTextLabel" parent="." unique_id=953651082]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -106.3125
+offset_top = -14.0
+offset_right = 106.3125
+offset_bottom = 14.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 4
+theme_override_fonts/normal_font = ExtResource("2_mb16t")
+theme_override_font_sizes/normal_font_size = 27
+bbcode_enabled = true
+text = "Palavra"
+fit_content = true
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Particulas" type="Node2D" parent="." unique_id=615565867]
+
+[node name="CPUParticles2D" type="CPUParticles2D" parent="Particulas" unique_id=1588396460]
+position = Vector2(2, 1)
+emitting = false
+amount = 6
+texture = ExtResource("3_2vg0a")
+one_shot = true
+emission_shape = 3
+emission_rect_extents = Vector2(50, 1)
+scale_amount_min = 0.1
+scale_amount_max = 0.2

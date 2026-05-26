@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://dwyd0kxolv3d2"]
+
+[ext_resource type="Script" uid="uid://d4nk5qtf6l5ol" path="res://scprits/game.gd" id="1_kr3q7"]
+
+[node name="Game" type="Node2D" unique_id=293808438]
+script = ExtResource("1_kr3q7")
+
+[node name="WordContainer" type="Node2D" parent="." unique_id=1964483967]
+z_index = 1
+
+[node name="SpawnTimer" type="Timer" parent="." unique_id=1415432614]
+wait_time = 2.0
+autostart = true

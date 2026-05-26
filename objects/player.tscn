@@ -1,0 +1,61 @@
+[gd_scene format=3 uid="uid://dod0gwioplvu4"]
+
+[ext_resource type="FontFile" uid="uid://bb7hyjuxcvo0w" path="res://fonts/Charybdis.ttf" id="1_eqqp1"]
+
+[node name="player" type="Node2D" unique_id=810787333]
+
+[node name="Label" type="Label" parent="." unique_id=595036514]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -323.5
+offset_top = -218.5
+offset_right = 323.5
+offset_bottom = 218.5
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 0
+theme_override_colors/font_color = Color(0, 0.8938824, 0.07677584, 1)
+theme_override_constants/line_spacing = -5
+theme_override_constants/paragraph_spacing = 0
+theme_override_fonts/font = ExtResource("1_eqqp1")
+text = "                                          AAAAAAAAA                                         
+                                      SAAAA     DAAAD                                      
+                                     AAA            AA                                     
+                                   AAA    AAAAAAAAAAAAAA                                   
+                                  AAA     9           qAA                                  
+                                 AAI        9bqqqqqqt  AAA                                 
+                                AAA         AAAAAAAAAAAAAAA                                
+                               AAA                        AA                               
+                              AAA              AAAAAAAAAAAAAA                              
+                             tAA                           AAh                             
+                             AA    wAAAAAAAAAAAAAAAAAAAu    AA                             
+                            OAAAAAAAAha6djotvwuspkd68mAAAAAAAAA                            
+                            AAAAAAAAA                 BAAAAAAAA                            
+                            AAAAAAAAA       AA        AAAAAAAAA                            
+                              AAAAAAAA      AAA      AAAAAAAA                              
+                                AAAAAAA             AAAAAAA                                
+                             AAAAAAAAAAAA         AAAAAAAAAAAA                             
+                          AAAAAAAAAAAAAAAAAAAAAAAAAAOGAAAAAAAAAAA                          
+                        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA                        
+                       AAAA                                     AAAA                       
+                       AA                   wpy                  uAA                       
+                      AAA  AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA  AAA                      
+                     AAAA  AAAAAAAAAAAAAA        rAAAAAAAAAAAAAA  AAAA                     
+                    2AAAA  AAAAAAAAAAAAA           AAAAAAAAAAAAA  AAAAI                    
+                    AAAAA  AAAAAAAAAAAA             AAAAAAAAAAAA  AAAAA                    
+                   JAAAAA  AAAAAAAAAAAA L1       Aw AAAAAAAAAAAA  AAAAAA                   
+                   AAAAAA  AAAAAAAAAAAA FAAAA AAAA  AAAAAAAAAAAA  AAAAAA                   
+                   AAAAAA  AAAAAAAAAAAAA     n     AAAAAAAAAAAAA  AAAAAA                   
+                   AAAAAA  AAAAAAAAAAAA    AABAA    AAAAAAAAAAAA  AAAAAA                   
+                    AAAAA  AAAAAAAAAAAAAAAA     AAAAAAAAAAAAAAAA  AAAAA                    
+                      AAAx AAAAAAAAAAAAAAAA     AAAAAAAAAAAAAAAA sAAA                      
+                        AD AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA AA                        
+                           AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA                           
+                           AA                                 AA                           
+                           AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA                           
+                           AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA                           "
+horizontal_alignment = 3
+vertical_alignment = 3
